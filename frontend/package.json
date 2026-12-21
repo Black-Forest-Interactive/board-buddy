@@ -52,7 +52,7 @@
     "@nx/workspace": "24.1.1",
     "@oxc-project/runtime": "^0.162.0",
     "@playwright/test": "^1.66.0",
-    "@schematics/angular": "^22.3.1",
+    "@schematics/angular": "^22.3.2",
     "@swc-node/register": "1.12.1",
     "@swc/core": "^1.16.30",
     "@swc/helpers": "^0.5.24",
